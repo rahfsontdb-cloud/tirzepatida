@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Revion+ | Tirzepatida</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --brand-main: #d600b4;
+            --brand-dark: #0a0014;
+        }
+
+        body {
+            background-color: var(--brand-dark);
+            color: #f8fafc;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            margin: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .text-balance { text-wrap: balance; }
+        
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(15px);
+            transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @keyframes pulse-bg {
+            0%, 100% { opacity: 0.1; transform: scale(1); }
+            50% { opacity: 0.2; transform: scale(1.1); }
+        }
+        .animate-bg {
+            animation: pulse-bg 10s infinite ease-in-out;
+        }
+
+        .video-container {
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+            background: #000;
+        }
+
+        @media (max-width: 640px) {
+            .hero-title { font-size: 3.5rem !important; line-height: 1; }
+            .section-title { font-size: 2rem !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 w-full z-[100] glass border-b border-white/5 px-4 py-3 flex items-center justify-center">
+        <div class="flex items-center gap-2">
+            <div class="w-7 h-7 bg-[#d600b4] rounded-lg flex items-center justify-center text-white font-black italic text-sm shadow-lg">R</div>
+            <span class="font-black tracking-tighter text-lg text-white italic">REVION⁺</span>
+        </div>
+    </nav>
+
+    <!-- BACKGROUND -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
+        <div class="absolute top-[-5%] left-[-10%] w-[80%] h-[40%] bg-[#4b0082]/30 rounded-full blur-[100px] animate-bg"></div>
+        <div class="absolute bottom-[10%] right-[-10%] w-[70%] h-[40%] bg-[#d600b4]/15 rounded-full blur-[100px]"></div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="relative pt-28 pb-12 px-5 z-10 text-center flex flex-col items-center">
+        <div class="max-w-4xl w-full reveal">
+            <div class="inline-block mb-4 px-3 py-1 bg-fuchsia-500/10 border border-fuchsia-500/20 rounded-full">
+                <span class="text-fuchsia-400 text-[10px] font-bold uppercase tracking-[0.2em]">Protocolo Elite 2025</span>
+            </div>
+            
+            <h1 class="hero-title text-6xl md:text-9xl font-black tracking-tighter text-white mb-6 uppercase">
+                Tirze<span class="text-[#d600b4]">patida</span>
+            </h1>
+            
+            <p class="text-sm md:text-xl text-slate-400 font-light max-w-xl mx-auto mb-10 leading-relaxed text-balance px-4 italic">
+                Tecnologia Avançada para Transformação Metabólica.
+            </p>
+
+            <div class="video-container mb-10 mx-auto">
+                <div class="wistia_responsive_padding" style="padding:56.25% 0 0 0;position:relative;">
+                    <div class="wistia_responsive_wrapper" style="height:100%;left:0;position:absolute;top:0;width:100%;">
+                        <div class="wistia_embed wistia_async_3wiq0qzp8m videoFoam=true" style="height:100%;position:relative;width:100%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SEÇÃO: POR QUE ESCOLHER -->
+    <section class="relative py-16 px-5 z-10 border-t border-white/5 bg-black/20">
+        <div class="max-w-4xl mx-auto reveal">
+            <div class="text-center mb-12">
+                <h2 class="section-title text-3xl font-black text-white uppercase italic tracking-tighter mb-4">Por que escolher a <span class="text-[#d600b4]">Tirzepatida?</span></h2>
+                <p class="text-slate-400 text-sm md:text-lg leading-relaxed">
+                    A tirzepatida representa uma nova geração no tratamento do Diabetes Tipo 2 e da obesidade, combinando ciência de ponta com resultados clínicos expressivos.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+                <div class="p-6 glass rounded-3xl border-l-4 border-fuchsia-500">
+                    <h4 class="text-white font-black uppercase text-sm mb-3">🔬 Tecnologia de Dupla Ação (GIP + GLP-1)</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed mb-4">Diferente de tratamentos convencionais, a tirzepatida atua em dois receptores hormonais ao mesmo tempo, proporcionando:</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2 text-slate-300 text-[11px]"><span class="text-fuchsia-500">✔️</span> Maior controle da glicose após as refeições</li>
+                        <li class="flex items-start gap-2 text-slate-300 text-[11px]"><span class="text-fuchsia-500">✔️</span> Redução da produção de glucagon</li>
+                        <li class="flex items-start gap-2 text-slate-300 text-[11px]"><span class="text-fuchsia-500">✔️</span> Estímulo inteligente à liberação de insulina</li>
+                        <li class="flex items-start gap-2 text-slate-300 text-[11px]"><span class="text-fuchsia-500">✔️</span> Retardo do esvaziamento gástrico</li>
+                        <li class="flex items-start gap-2 text-slate-300 text-[11px]"><span class="text-fuchsia-500">✔️</span> Redução significativa do apetite</li>
+                    </ul>
+                </div>
+                
+                <div class="p-6 glass rounded-3xl border-l-4 border-fuchsia-500">
+                    <h4 class="text-white font-black uppercase text-sm mb-3">⚖️ Resultados Reais em Perda de Peso</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed mb-4">Estudos clínicos demonstram resultados consistentes e sustentáveis:</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-start gap-2 text-slate-300 text-[11px]"><span class="text-fuchsia-500">🔹</span> Redução média que pode chegar a até 20% do peso corporal</li>
+                        <li class="flex items-start gap-2 text-slate-300 text-[11px]"><span class="text-fuchsia-500">🔹</span> Diminuição da gordura visceral</li>
+                        <li class="flex items-start gap-2 text-slate-300 text-[11px]"><span class="text-fuchsia-500">🔹</span> Controle da compulsão alimentar</li>
+                        <li class="flex items-start gap-2 text-slate-300 text-[11px]"><span class="text-fuchsia-500">🔹</span> Maior saciedade ao longo do dia</li>
+                    </ul>
+                    <p class="text-[10px] text-slate-500 italic mt-4">A perda de peso ocorre de forma gradual e sustentável.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO: CONTROLE DIABETES E BENEFÍCIOS -->
+    <section class="relative py-16 px-5 z-10 border-t border-white/5">
+        <div class="max-w-5xl mx-auto reveal">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-2xl font-black text-white uppercase italic mb-6 tracking-tighter tracking-tighter">📉 Controle Avançado <br><span class="text-[#d600b4]">do Diabetes Tipo 2</span></h3>
+                    <div class="space-y-4">
+                        <p class="flex items-center gap-3 text-slate-400 text-xs font-bold uppercase tracking-widest"><span class="w-1.5 h-1.5 bg-fuchsia-500 rounded-full"></span> Redução significativa da HbA1c</p>
+                        <p class="flex items-center gap-3 text-slate-400 text-xs font-bold uppercase tracking-widest"><span class="w-1.5 h-1.5 bg-fuchsia-500 rounded-full"></span> Melhora da sensibilidade à insulina</p>
+                        <p class="flex items-center gap-3 text-slate-400 text-xs font-bold uppercase tracking-widest"><span class="w-1.5 h-1.5 bg-fuchsia-500 rounded-full"></span> Menor variabilidade glicêmica</p>
+                        <p class="flex items-center gap-3 text-slate-400 text-xs font-bold uppercase tracking-widest"><span class="w-1.5 h-1.5 bg-fuchsia-500 rounded-full"></span> Apoio ao controle metabólico de longo prazo</p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-black text-white uppercase italic mb-6 tracking-tighter tracking-tighter">❤️ Benefícios <br><span class="text-[#d600b4]">Metabólicos Ampliados</span></h3>
+                    <div class="space-y-4">
+                        <p class="flex items-center gap-3 text-slate-400 text-xs font-bold uppercase tracking-widest"><span class="w-1.5 h-1.5 bg-fuchsia-500 rounded-full"></span> Melhora no perfil lipídico</p>
+                        <p class="flex items-center gap-3 text-slate-400 text-xs font-bold uppercase tracking-widest"><span class="w-1.5 h-1.5 bg-fuchsia-500 rounded-full"></span> Redução de riscos cardiovasculares</p>
+                        <p class="flex items-center gap-3 text-slate-400 text-xs font-bold uppercase tracking-widest"><span class="w-1.5 h-1.5 bg-fuchsia-500 rounded-full"></span> Apoio na resistência à insulina</p>
+                        <p class="flex items-center gap-3 text-slate-400 text-xs font-bold uppercase tracking-widest"><span class="w-1.5 h-1.5 bg-fuchsia-500 rounded-full"></span> Impacto positivo na saúde metabólica global</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: CLIQUES -->
+    <section class="relative py-16 px-5 z-10 border-t border-white/5 bg-black/20">
+        <div class="max-w-6xl mx-auto reveal">
+            <div class="text-center mb-8">
+                <h2 class="section-title text-3xl font-black text-white uppercase italic tracking-tighter">Guia de <span class="text-[#d600b4]">Cliques</span></h2>
+                <p class="text-slate-500 text-xs mt-2">Protocolo para Caneta Premium</p>
+            </div>
+
+            <div class="flex justify-center mb-10 px-2">
+                <img src="https://i.postimg.cc/XYKnbqsS/TIRZEPATIDA-2.png" alt="Caneta" class="w-full max-w-lg drop-shadow-[0_0_30px_rgba(214,0,180,0.1)]">
+            </div>
+
+            <div id="dosage-grid" class="grid grid-cols-2 gap-3"></div>
+        </div>
+    </section>
+
+    <!-- SECTION: UI SERINGA -->
+    <section class="relative py-16 px-5 z-10 border-t border-white/5">
+        <div class="max-w-6xl mx-auto reveal text-center">
+            <h2 class="section-title text-3xl font-black text-white uppercase italic tracking-tighter mb-8">Contagem <span class="text-[#d600b4]">UI</span></h2>
+            <div class="flex justify-center mb-10 px-4">
+                <img src="https://i.postimg.cc/bNBW7SS1/Contagem-de-ui-para-tirzepatida.png" alt="Seringa" class="w-full max-w-lg brightness-110">
+            </div>
+            <div id="syringe-grid" class="grid grid-cols-2 gap-3"></div>
+        </div>
+    </section>
+
+    <!-- PROGRESSÃO -->
+    <section class="py-16 px-5 z-10 border-t border-white/5">
+        <div class="max-w-xl mx-auto reveal">
+            <h2 class="section-title text-3xl font-black text-white mb-10 uppercase tracking-tighter text-center">Evolução do <span class="text-[#d600b4]">Plano</span></h2>
+            <div id="progression-list" class="space-y-3"></div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO: PARA QUEM E SEGURANÇA DETALHADA -->
+    <section class="py-16 px-5 z-10 bg-[#05000a] border-t border-white/5">
+        <div class="max-w-4xl mx-auto reveal">
+            
+            <div class="glass p-8 rounded-3xl mb-12 border-l-4 border-blue-500">
+                <h3 class="text-xl font-black text-white uppercase mb-6 italic tracking-tight">👩‍⚕️ Para Quem é <span class="text-blue-500">Indicado?</span></h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <p class="text-slate-400 text-xs font-bold uppercase tracking-widest flex items-center gap-2"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span> Pessoas com Diabetes Tipo 2</p>
+                    <p class="text-slate-400 text-xs font-bold uppercase tracking-widest flex items-center gap-2"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span> Sobrepeso ou obesidade</p>
+                    <p class="text-slate-400 text-xs font-bold uppercase tracking-widest flex items-center gap-2"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span> Pacientes com resistência à insulina</p>
+                    <p class="text-slate-400 text-xs font-bold uppercase tracking-widest flex items-center gap-2"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span> Busca por melhora metabólica profissional</p>
+                </div>
+            </div>
+
+            <div class="text-center mb-12">
+                <h2 class="section-title text-3xl font-black text-white uppercase italic tracking-tighter">🛡️ Segurança e <span class="text-red-500">Informações</span></h2>
+                <p class="text-slate-500 text-xs mt-4 leading-relaxed max-w-2xl mx-auto italic">
+                    ⚠️ Informações Importantes Antes de Iniciar o Tratamento: A tirzepatida é um medicamento seguro quando bem indicado, porém requer cuidados específicos.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 mb-8">
+                <div class="glass p-6 rounded-3xl border-red-500/20">
+                    <h4 class="text-red-500 font-black uppercase text-sm mb-4">🚫 Contraindicações</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-2 text-slate-300 text-[10px] leading-tight">❌ Histórico pessoal ou familiar de carcinoma medular de tireoide</li>
+                        <li class="flex items-start gap-2 text-slate-300 text-[10px] leading-tight">❌ Síndrome de neoplasia endócrina múltipla tipo 2 (MEN 2)</li>
+                        <li class="flex items-start gap-2 text-slate-300 text-[10px] leading-tight">❌ Hipersensibilidade conhecida à substância</li>
+                        <li class="flex items-start gap-2 text-slate-300 text-[10px] leading-tight">❌ Gestantes ou mulheres em amamentação</li>
+                        <li class="flex items-start gap-2 text-slate-300 text-[10px] leading-tight">❌ Histórico de pancreatite recorrente</li>
+                    </ul>
+                </div>
+                
+                <div class="glass p-6 rounded-3xl border-amber-500/20">
+                    <h4 class="text-amber-500 font-black uppercase text-sm mb-4">🔎 Avaliação Médica Especial</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-2 text-slate-300 text-[10px] leading-tight">⚠️ Doença gastrointestinal grave</li>
+                        <li class="flex items-start gap-2 text-slate-300 text-[10px] leading-tight">⚠️ Histórico de pancreatite ou Doença renal</li>
+                        <li class="flex items-start gap-2 text-slate-300 text-[10px] leading-tight">⚠️ Uso concomitante de insulina</li>
+                        <li class="flex items-start gap-2 text-slate-300 text-[10px] leading-tight">⚠️ Pacientes com distúrbios alimentares ativos</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="glass p-6 rounded-3xl text-center">
+                <h4 class="text-white font-black uppercase text-sm mb-6">🤢 Possíveis Efeitos Colaterais</h4>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                    <div class="p-3 bg-white/5 rounded-xl text-slate-400 text-[10px] font-bold uppercase border border-white/5">Náuseas</div>
+                    <div class="p-3 bg-white/5 rounded-xl text-slate-400 text-[10px] font-bold uppercase border border-white/5">Vômitos</div>
+                    <div class="p-3 bg-white/5 rounded-xl text-slate-400 text-[10px] font-bold uppercase border border-white/5">Diarreia</div>
+                    <div class="p-3 bg-white/5 rounded-xl text-slate-400 text-[10px] font-bold uppercase border border-white/5">Constipação</div>
+                    <div class="p-3 bg-white/5 rounded-xl text-slate-400 text-[10px] font-bold uppercase border border-white/5">Estufamento</div>
+                    <div class="p-3 bg-white/5 rounded-xl text-slate-400 text-[10px] font-bold uppercase border border-white/5">Redução Apetite</div>
+                </div>
+                <p class="text-[10px] text-slate-500 mt-4 italic">Sintomas geralmente leves que diminuem com o ajuste progressivo da dose.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: FAQ -->
+    <section class="py-16 px-5 z-10 border-t border-white/5">
+        <div class="max-w-4xl mx-auto reveal">
+            <h2 class="section-title text-3xl font-black text-white mb-10 uppercase tracking-tighter text-center">Perguntas <span class="text-[#d600b4]">Frequentes</span></h2>
+            <div class="space-y-4">
+                <div class="glass p-6 rounded-2xl">
+                    <h4 class="text-white font-black text-sm uppercase mb-2">A tirzepatida é aprovada para emagrecimento?</h4>
+                    <p class="text-slate-500 text-xs leading-relaxed">Sim, além do tratamento do Diabetes Tipo 2, estudos demonstram eficácia significativa na perda de peso sob indicação médica.</p>
+                </div>
+                <div class="glass p-6 rounded-2xl">
+                    <h4 class="text-white font-black text-sm uppercase mb-2">Quanto tempo leva para começar a ver resultados?</h4>
+                    <p class="text-slate-500 text-xs leading-relaxed">Os primeiros resultados costumam aparecer nas primeiras semanas, com evolução progressiva ao longo dos meses.</p>
+                </div>
+                <div class="glass p-6 rounded-2xl">
+                    <h4 class="text-white font-black text-sm uppercase mb-2">É necessário fazer dieta e exercício?</h4>
+                    <p class="text-slate-500 text-xs leading-relaxed">Sim. A tirzepatida potencializa os resultados quando associada a alimentação equilibrada e atividade física.</p>
+                </div>
+                <div class="glass p-6 rounded-2xl">
+                    <h4 class="text-white font-black text-sm uppercase mb-2">O tratamento é definitivo?</h4>
+                    <p class="text-slate-500 text-xs leading-relaxed">O controle metabólico exige acompanhamento contínuo. A duração do tratamento é individualizada.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-16 border-t border-white/5 bg-black/80 text-center px-6">
+        <div class="flex items-center justify-center mb-8">
+            <div class="inline-flex items-center gap-3 px-5 py-2.5 rounded-2xl border border-fuchsia-500/40 bg-white/5 shadow-[0_0_20px_rgba(214,0,180,0.25)]">
+                <div class="w-9 h-9 bg-slate-700/60 rounded-lg flex items-center justify-center text-white font-black italic text-base">R</div>
+                <span class="font-black tracking-tighter text-xl md:text-2xl text-white italic">REVION⁺</span>
+            </div>
+        </div>
+        <p class="text-[10px] text-slate-500 font-bold uppercase tracking-[0.3em] mb-4">v25.4 Final • Mobile Optimized</p>
+        <p class="text-[10px] text-slate-500/40 max-w-xs mx-auto italic leading-relaxed px-4">
+            Consulte sempre um profissional de saúde. Resultados variam conforme o organismo.
+        </p>
+    </footer>
+
+    <script src="https://fast.wistia.com/assets/external/E-v1.js" async></script>
+
+    <script>
+        const dosageItems = [
+            { dose: "2,5 mg", clicks: "8 cliques" },
+            { dose: "5 mg", clicks: "14 cliques" },
+            { dose: "7,5 mg", clicks: "20 cliques" },
+            { dose: "10 mg", clicks: "28 cliques" },
+            { dose: "12,5 mg", clicks: "34 cliques" },
+            { dose: "15 mg", clicks: "40 cliques" },
+            { dose: "17,5 mg", clicks: "48 cliques" },
+            { dose: "20 mg", clicks: "55 cliques" },
+            { dose: "22,5 mg", clicks: "60 cliques", highlight: true },
+        ];
+
+        const syringeItems = [
+            { dose: "2,5 mg", ui: "8 Ui" },
+            { dose: "5 mg", ui: "14 Ui" },
+            { dose: "7,5 mg", ui: "20 Ui" },
+            { dose: "10 mg", ui: "28 Ui" },
+            { dose: "12,5 mg", ui: "34 Ui" },
+            { dose: "15 mg", ui: "40 Ui" },
+            { dose: "17,5 mg", ui: "48 Ui" },
+            { dose: "20 mg", ui: "55 Ui" },
+            { dose: "22,5 mg", ui: "60 Ui", highlight: true },
+        ];
+
+        const progressionSteps = [
+            { weeks: "Semanas 1-4", dose: "2,5 mg", desc: "Fase de adaptação." },
+            { weeks: "Semanas 5-8", dose: "5,0 mg", desc: "Perda ponderal ativa." },
+            { weeks: "Semanas 9-12", dose: "7,5 mg", desc: "Otimização metabólica." },
+            { weeks: "Semanas 13-15", dose: "10,0 mg", desc: "Alta Performance." },
+        ];
+
+        function renderGrids() {
+            const dosageGrid = document.getElementById('dosage-grid');
+            if (dosageGrid) {
+                dosageGrid.innerHTML = dosageItems.map(item => `
+                    <div class="p-4 rounded-2xl border ${item.highlight ? 'bg-gradient-to-br from-[#d600b4] to-[#7b0067] border-white/20 text-white shadow-lg' : 'bg-white/5 border-white/5'}">
+                        <span class="text-[8px] font-bold uppercase tracking-widest block opacity-60 mb-1">Dose</span>
+                        <div class="text-lg font-black leading-tight">${item.dose}</div>
+                        <div class="text-[10px] font-bold ${item.highlight ? 'text-white' : 'text-[#d600b4]'}">${item.clicks}</div>
+                    </div>
+                `).join('');
+            }
+
+            const syringeGrid = document.getElementById('syringe-grid');
+            if (syringeGrid) {
+                syringeGrid.innerHTML = syringeItems.map(item => `
+                    <div class="p-4 rounded-xl border ${item.highlight ? 'bg-fuchsia-600 border-fuchsia-400 text-white' : 'bg-white/5 border-white/5'}">
+                        <div class="text-lg font-black">${item.dose}</div>
+                        <div class="text-xs font-bold ${item.highlight ? 'text-white' : 'text-[#d600b4]'}">${item.ui}</div>
+                    </div>
+                `).join('');
+            }
+
+            const progressionList = document.getElementById('progression-list');
+            if (progressionList) {
+                progressionList.innerHTML = progressionSteps.map(step => `
+                    <div class="flex items-center gap-4 p-5 bg-white/5 border border-white/5 rounded-2xl">
+                        <div class="min-w-[80px]">
+                            <span class="text-fuchsia-500 text-[8px] font-bold uppercase block">${step.weeks}</span>
+                            <div class="text-xl font-black text-white">${step.dose}</div>
+                        </div>
+                        <div class="w-px h-8 bg-white/10"></div>
+                        <p class="text-slate-400 italic text-[11px] leading-tight">${step.desc}</p>
+                    </div>
+                `).join('');
+            }
+        }
+
+        function reveal() {
+            const reveals = document.querySelectorAll(".reveal");
+            reveals.forEach(el => {
+                const elementTop = el.getBoundingClientRect().top;
+                if (elementTop < window.innerHeight - 100) el.classList.add("active");
+            });
+        }
+
+        window.addEventListener("scroll", reveal);
+        window.onload = () => {
+            renderGrids();
+            reveal();
+        };
+    </script>
+</body>
+</html>
